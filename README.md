@@ -11,8 +11,9 @@ the private repository on disk can download them.
   only explains it. Makes no network calls.
 - `rank-findings-cli.mjs`: runs the ranker on one run's facts, read as JSON from
   a file or stdin, and prints the result as JSON.
-- `cve-watch.mjs`: filters the CVE list's change log for new CVE records that
-  name a vendor or product in a terms file, and prints the result as JSON.
+- `cve-watch.mjs`: filters the CVE list's change log for new CVE records, or
+  updated ones with `--entries updated`, that name a vendor or product in a
+  terms file, and prints the result as JSON.
 - `scorecard-rollup.mjs`: reads the scorecard blocks that the runs post to their
   run log, and computes the week's figures and a dashboard page from them.
 
